@@ -4,6 +4,7 @@ SITENAME = "theeluwin archive"
 SITEURL = 'https://theeluwin.github.io'
 SITEDESCRIPTION = "theeluwin archive"
 GOOGLE_ANALYTICS_ID = 'UA-36051760-9'
+NAVER_SITE_ID = '48df94f848267d2324c62464ac6bd9607514d4fe'
 
 # time
 TIMEZONE = 'Asia/Seoul'
